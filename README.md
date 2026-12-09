@@ -8,7 +8,11 @@ A modern, responsive product landing page showcasing the **DJI Mavic 4 Pro** dro
 
 ## Preview
 
-![Ultimate Drone Preview](images/preview.png)
+<details>
+  <summary>Click to view full-page preview</summary>
+  <br>
+  <img src="images/preview.png" alt="Ultimate Drone Preview" width="600" />
+</details>
 
 ---
 
@@ -53,7 +57,7 @@ To run this project locally on your machine:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Mohamed-Hossam0/ultimate-drone.git
+   git clone [https://github.com/Mohamed-Hossam0/ultimate-drone.git](https://github.com/Mohamed-Hossam0/ultimate-drone.git)
    ```
 2. Navigate to the project folder:
    ```bash
